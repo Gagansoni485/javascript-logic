@@ -1,4 +1,7 @@
-// let arr = [0,"gbewuibewu" ,-4298 ,9];
+
+// if string is not there
+
+// let arr = [0,78 ,-4298 ,9];
 // let i ; 
 // let max = arr[0] ;
 // for (i= 0 ; i < arr.length ; i++){
@@ -18,7 +21,7 @@
 
 
 
- // if string is not there
+ // if string is there
 
  let arr = [0,"sgsgsg" ,-4298 ,9];
 let i ; 

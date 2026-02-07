@@ -34,3 +34,39 @@ function anagrams(string1 , string2){
        console.log("anagram")
 }
 anagrams("cat", "act")
+
+
+
+
+
+
+function anagrams(string1, string2) {
+
+    if (string1.length !== string2.length) {
+        return false;
+    }
+
+    let arr2 = string2.split(""); // to mark used chars
+
+    for (let i = 0; i < string1.length; i++) {
+        let found = false;
+
+        for (let j = 0; j < arr2.length; j++) {
+            if (string1[i] === arr2[j]) {
+                found = true;
+                arr2[j] = null; // mark as used
+                break;
+            }
+        }
+
+        if (!found) {
+            return false;
+        }
+    }
+
+    return true;
+}
+
+console.log(anagrams("cat", "act")); // true
+console.log(anagrams("cat", "car")); // false
+

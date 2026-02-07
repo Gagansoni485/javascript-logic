@@ -3,17 +3,6 @@ var b= 20
 sum = a+b ; 
 console.log("sum of the value is :" , sum) ; 
 
-// taking input from the user 
-
-let x = Number(prompt("Enter first number"));
-let y = Number(prompt("Enter second number"));
-
-let sum = x + y;
-console.log("Sum:", sum);
-
-
-
-
 // finction ke saath 
 function add (a,b){
     console.log("sum of two number is :" , a+b) ;

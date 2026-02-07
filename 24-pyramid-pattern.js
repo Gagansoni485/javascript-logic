@@ -57,3 +57,10 @@ function pyramid(n) {
 
 pyramid(5);
 
+
+
+//  4 spaces + 1
+//  3 spaces + 12 + 1 (reverse)
+//  2 spaces + 123 + 21
+//  1 spaces + 1234 + 321
+//  0 spaces + 12345 + 4321

@@ -11,7 +11,7 @@ function FizzBuzz(n){
   for (let i = 1; i <= n; i++) {
 
     if (i % 3 === 0 && i % 5 === 0) {
-      console.log("FizzBuzz");
+      console.log("FizzBuzz");   // i = fuzz galat , bhyii print karana hai assign nhi karna
     }
     else if (i % 3 === 0) {
       console.log("Fizz");
@@ -27,3 +27,18 @@ function FizzBuzz(n){
 }
 
 FizzBuzz(36);
+
+// Don’t redeclare loop variables
+
+// Strings ≠ variables
+
+// "Fizz" ✅
+// Fizz ❌ (undefined)
+
+
+// Check most specific condition first
+
+// 3 && 5 → 3 → 5
+
+
+// FizzBuzz prints, it doesn’t replace numbers
